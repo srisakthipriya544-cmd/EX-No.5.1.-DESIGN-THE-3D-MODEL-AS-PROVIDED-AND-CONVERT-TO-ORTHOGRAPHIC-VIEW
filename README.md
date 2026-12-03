@@ -34,7 +34,7 @@ Draw the mounting holes and central hole using the Circle tool.
 Use Extrude Cut to create all the required holes.
 Add circular edges and apply the required Fillet to smooth the edges
 ## sketch
-<img width="805" height="557" alt="Screenshot 2026-12-03 224006" src="https://github.com/user-attachments/assets/1305777a-ade8-4cc7-b65d-f15fb7596982" />
+<img width="600" height="400" alt="Screenshot 2026-12-03 224006" src="https://github.com/user-attachments/assets/1305777a-ade8-4cc7-b65d-f15fb7596982" />
 
 ## OUTPUT
 <img width="790" height="557" alt="ex5 1" src="https://github.com/user-attachments/assets/16535bb2-e24c-4de4-bd1b-3bd165aa8e8f" />
