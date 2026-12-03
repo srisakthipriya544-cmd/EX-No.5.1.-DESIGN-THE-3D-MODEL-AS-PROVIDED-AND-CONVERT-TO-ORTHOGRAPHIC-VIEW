@@ -33,10 +33,12 @@ Create two additional mounting lugs on the opposite sides of the base.
 Draw the mounting holes and central hole using the Circle tool.
 Use Extrude Cut to create all the required holes.
 Add circular edges and apply the required Fillet to smooth the edges
+## sketch
+<img width="805" height="557" alt="Screenshot 2026-12-03 224006" src="https://github.com/user-attachments/assets/1305777a-ade8-4cc7-b65d-f15fb7596982" />
 
 ## OUTPUT
+<img width="790" height="557" alt="ex5 1" src="https://github.com/user-attachments/assets/16535bb2-e24c-4de4-bd1b-3bd165aa8e8f" />
 
-<img width="805" height="557" alt="Screenshot 2026-12-03 224006" src="https://github.com/user-attachments/assets/9ef8f23c-87ea-49bb-a937-20025eefb6d2" />
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
